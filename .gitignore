@@ -1,0 +1,12 @@
+node_modules/
+.gradle/
+build/
+target/
+.hvigor/
+oh_modules/
+.idea/
+.vscode/
+.DS_Store
+*.iml
+*.log
+*.apk
